@@ -1,5 +1,6 @@
-package com.aidocs.backend.user.entity;
+package com.aidocs.backend.user.repository;
 
+import com.aidocs.backend.user.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
