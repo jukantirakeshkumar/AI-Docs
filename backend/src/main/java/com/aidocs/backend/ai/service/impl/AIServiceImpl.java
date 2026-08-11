@@ -1,5 +1,6 @@
-package com.aidocs.backend.ai.service;
+package com.aidocs.backend.ai.service.impl;
 
+import com.aidocs.backend.ai.service.AIService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
